@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Savithri Kumari Khadka — Computer Applications student and aspiring Web Developer crafting intuitive, modern web experiences." />
+  <title>Savithri Kumari Khadka — Web Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Aurora Canvas & Cursor Spotlight -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <div class="noise-layer"></div>
+  </div>
+
+  <!-- Smooth Page Transition Curtain -->
+  <div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#page-viewport">Skip to content</a>
+
+  <!-- Floating Pill Header -->
+  <header class="site-header">
+    <div class="nav-shell">
+      <button class="brand" type="button" data-nav-target="about" aria-label="Go to About Me">
+        <span class="brand-orb" aria-hidden="true">S</span>
+        <span class="brand-name">Savithri<span class="brand-dot">.</span></span>
+      </button>
+
+      <nav class="nav-pills" aria-label="Page navigation">
+        <button class="nav-pill active" type="button" data-nav-target="about">About Me</button>
+        <button class="nav-pill" type="button" data-nav-target="work">Work</button>
+        <button class="nav-pill" type="button" data-nav-target="expertise">Expertise</button>
+        <button class="nav-pill" type="button" data-nav-target="journey">Journey</button>
+      </nav>
+
+      <div class="nav-controls">
+        <button class="nav-resume-pill" type="button" data-open-resume>
+          <span>Resume</span>
+        </button>
+
+        <button
+          class="theme-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <button class="mobile-pill active" type="button" data-nav-target="about">About Me</button>
+      <button class="mobile-pill" type="button" data-nav-target="work">Work</button>
+      <button class="mobile-pill" type="button" data-nav-target="expertise">Expertise</button>
+      <button class="mobile-pill" type="button" data-nav-target="journey">Journey</button>
+      <button class="mobile-pill mobile-resume-pill" type="button" data-open-resume>View Resume</button>
+    </div>
+  </header>
+
+  <!-- Main Multi-Page Viewport -->
+  <main id="page-viewport" class="page-viewport">
+    <!-- ==================== PAGE 1: ABOUT ME (LANDING PAGE) ==================== -->
+    <section class="page-view is-active" id="page-about" data-page="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-editorial-header stagger-in">
+          <div class="eyebrow-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>BCA Student &amp; Aspiring Web Developer • Bangalore</span>
+          </div>
+
+          <h1 class="about-fullname" id="about-heading">
+            Savithri Kumari <span class="serif-accent">Khadka</span>
+          </h1>
+          <p class="about-tagline">
+            Designing <span class="serif-accent">thoughtful</span> web experiences with clarity, curiosity &amp; craft.
+          </p>
+        </div>
+
+        <div class="about-stage stagger-in">
+          <!-- Interesting Editorial Introduction -->
+          <article class="bento-card spotlight-card about-essay">
+            <blockquote class="about-pullquote">
+              “Great web experiences feel <span class="serif-accent">effortless</span> — where expressive design meets quiet, dependable logic.”
+            </blockquote>
+
+            <div class="about-prose">
+              <p class="about-dropcap">
+                Hi! I'm <strong>Savithri Kumari Khadka</strong>, a BCA student at Kristu Jayanti University, Bangalore, with a growing passion for technology, programming, and web development.
+              </p>
+              <p>
+                I enjoy exploring new technologies, learning different programming languages, and turning creative ideas into practical digital solutions. Through academic projects like <em>Aqua Vista</em>, I've gained experience in developing applications, working with databases, and designing user-friendly interfaces.
+              </p>
+              <p>
+                I'm always eager to learn, improve my skills, and take on new challenges. I believe in continuous learning, creativity, and making the most of every opportunity.
+              </p>
+              <p>
+                My goal is to grow as a developer and create meaningful digital experiences.
+              </p>
+            </div>
+
+            <div class="about-highlights-strip" aria-label="Personal highlights">
+              <span class="highlight-chip">Creative Thinker</span>
+              <span class="highlight-sep" aria-hidden="true">|</span>
+              <span class="highlight-chip">Quick Learner</span>
+              <span class="highlight-sep" aria-hidden="true">|</span>
+              <span class="highlight-chip">Tech Enthusiast</span>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-nav-target="work">
+                <span>Explore Featured Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+              <button class="btn btn-glass" type="button" data-nav-target="expertise">
+                <span>View Capabilities</span>
+              </button>
+              <button class="btn btn-glass" type="button" data-open-resume>
+                <span>View Resume</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Visual Emblem + Small Personal Information Card -->
+          <aside class="about-sidebar">
+            <div class="visual-canvas visual-compact" id="tilt-stage">
+              <div class="canvas-glow" aria-hidden="true"></div>
+              <div class="showcase-header">
+                <span class="showcase-kicker">Creative Technologist</span>
+              </div>
+              <div class="showcase-centerpiece compact-centerpiece">
+                <div class="orbital-ring ring-outer" aria-hidden="true"></div>
+                <div class="orbital-ring ring-inner" aria-hidden="true"></div>
+                <div class="center-emblem">
+                  <span class="emblem-initials">SK</span>
+                  <span class="emblem-caption">UI • Web • Data</span>
+                </div>
+              </div>
+            </div>
+
+            <article class="bento-card spotlight-card personal-card">
+              <div class="personal-monogram">
+                <span class="monogram-circle" aria-hidden="true">SK</span>
+                <div>
+                  <span class="bento-tag">Personal Note</span>
+                  <h2>At a Glance</h2>
+                </div>
+              </div>
+
+              <dl class="personal-facts">
+                <div class="fact-row">
+                  <dt>Full Name</dt>
+                  <dd>Savithri Kumari Khadka</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>City</dt>
+                  <dd>Bangalore, Karnataka, India</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Degree</dt>
+                  <dd>BCA (2024 – 2027) • 7.79 CGPA</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>University</dt>
+                  <dd>Kristu Jayanti University</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Languages</dt>
+                  <dd>English, Hindi, Kannada (Basic)</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Creative Sparks</dt>
+                  <dd>Drawing, Dancing, Reading</dd>
+                </div>
+              </dl>
+            </article>
+          </aside>
+        </div>
+
+        <!-- Editorial Bento Highlights -->
+        <div class="bento-grid home-bento stagger-in">
+          <article class="bento-card bento-wide spotlight-card" data-nav-target="work" role="button" tabindex="0">
+            <div class="bento-top">
+              <span class="bento-tag">Featured Case Study</span>
+              <span class="arrow-circle" aria-hidden="true">↗</span>
+            </div>
+            <h2>Aqua Vista — Aquarium Visitor Experience</h2>
+            <p>
+              An intuitive full-stack web experience designed to help aquarium visitors browse diverse aquatic species, backed by structured MongoDB data persistence.
+            </p>
+            <div class="pill-row">
+              <span class="soft-pill">UI Architecture</span>
+              <span class="soft-pill">HTML &amp; CSS</span>
+              <span class="soft-pill">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card" data-nav-target="expertise" role="button" tabindex="0">
+            <div class="bento-top">
+              <span class="bento-tag">Design &amp; Stack</span>
+              <span class="arrow-circle" aria-hidden="true">↗</span>
+            </div>
+            <h3>Visual Craft Meets Logic</h3>
+            <p>
+              Combining frontend design sensibilities with C, Java, MySQL, and MongoDB fundamentals.
+            </p>
+          </article>
+
+          <article class="bento-card spotlight-card" data-nav-target="journey" role="button" tabindex="0">
+            <div class="bento-top">
+              <span class="bento-tag">Background</span>
+              <span class="arrow-circle" aria-hidden="true">↗</span>
+            </div>
+            <h3>5+ Tech Certifications</h3>
+            <p>
+              Verified credentials across MongoDB, Git &amp; GitHub, NASSCOM Digital Engineering, Java, and C.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: WORK ==================== -->
+    <section class="page-view" id="page-work" data-page="work" hidden aria-labelledby="work-heading">
+      <div class="container">
+        <div class="page-intro stagger-in">
+          <span class="section-label">Selected Work</span>
+          <h1 class="page-title" id="work-heading">
+            Projects shaped around <span class="serif-accent">human</span> usability.
+          </h1>
+          <p class="page-subtitle">
+            Interactive experiences and full-stack builds focused on intuitive flow, clean visual hierarchy, and reliable data persistence.
+          </p>
+        </div>
+
+        <!-- Interactive Aqua Vista Showcase -->
+        <article class="project-stage spotlight-card stagger-in">
+          <div class="project-interactive-frame">
+            <div class="browser-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="chrome-title">Aqua Vista — Interactive Concept Preview</div>
+            </div>
+
+            <div class="aquavista-ui">
+              <div class="aqua-topbar">
+                <div>
+                  <span class="aqua-sub">Visitor Explorer</span>
+                  <h3>Marine Species Gallery</h3>
+                </div>
+                <div class="aqua-zone-tabs" role="tablist" aria-label="Filter aquarium zone">
+                  <button class="zone-tab active" type="button" data-zone="all">All</button>
+                  <button class="zone-tab" type="button" data-zone="reef">Coral Reef</button>
+                  <button class="zone-tab" type="button" data-zone="deep">Deep Ocean</button>
+                </div>
+              </div>
+
+              <div class="aqua-layout">
+                <div class="aqua-list" id="aqua-species-list">
+                  <button class="species-btn active" type="button" data-species="clownfish" data-zone="reef">
+                    <span class="species-emoji" aria-hidden="true">🐠</span>
+                    <span>
+                      <strong>Ocellaris Clownfish</strong>
+                      <small>Coral Reef Pavilion</small>
+                    </span>
+                  </button>
+                  <button class="species-btn" type="button" data-species="bluetang" data-zone="reef">
+                    <span class="species-emoji" aria-hidden="true">🐟</span>
+                    <span>
+                      <strong>Palette Surgeonfish</strong>
+                      <small>Indo-Pacific Lagoon</small>
+                    </span>
+                  </button>
+                  <button class="species-btn" type="button" data-species="reefshark" data-zone="deep">
+                    <span class="species-emoji" aria-hidden="true">🦈</span>
+                    <span>
+                      <strong>Blacktip Reef Shark</strong>
+                      <small>Deep Ocean Tunnel</small>
+                    </span>
+                  </button>
+                  <button class="species-btn" type="button" data-species="seaturtle" data-zone="deep">
+                    <span class="species-emoji" aria-hidden="true">🐢</span>
+                    <span>
+                      <strong>Green Sea Turtle</strong>
+                      <small>Pelagic Sanctuary</small>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="aqua-detail-panel" id="aqua-detail-panel">
+                  <span class="detail-zone" id="aqua-detail-zone">Coral Reef Pavilion</span>
+                  <h4 id="aqua-detail-name">Ocellaris Clownfish</h4>
+                  <p id="aqua-detail-desc">
+                    Vibrant reef-dwelling species known for its symbiotic relationship with sea anemones and lively coral habitat interactions.
+                  </p>
+                  <div class="detail-meta">
+                    <div>
+                      <span>Habitat</span>
+                      <strong id="aqua-detail-habitat">Warm Coral Reefs</strong>
+                    </div>
+                    <div>
+                      <span>Diet</span>
+                      <strong id="aqua-detail-diet">Omnivore</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-narrative">
+            <div class="bento-top">
+              <span class="bento-tag">Featured Academic Build</span>
+              <span class="status-badge">Full-Stack</span>
+            </div>
+            <h2>Aqua Vista — Aquarium Visitor Application</h2>
+            <p>
+              Built to transform how aquarium visitors discover and explore marine life. The interface guides visitors effortlessly across species profiles while backend logic manages records and persistent storage.
+            </p>
+
+            <div class="pillar-grid">
+              <div class="pillar">
+                <h4>Visitor-First UI</h4>
+                <p>Clean visual hierarchy designed for quick species discovery and effortless reading.</p>
+              </div>
+              <div class="pillar">
+                <h4>Full-Stack Logic</h4>
+                <p>Backend workflows managing species records, user interactions, and reliable data flow.</p>
+              </div>
+              <div class="pillar">
+                <h4>MongoDB Persistence</h4>
+                <p>Structured document storage ensuring fast retrieval and organized species metadata.</p>
+              </div>
+            </div>
+
+            <div class="pill-row">
+              <span class="soft-pill">HTML5</span>
+              <span class="soft-pill">CSS3</span>
+              <span class="soft-pill">MongoDB</span>
+              <span class="soft-pill">VS Code</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Additional Studio Cards -->
+        <div class="two-col-grid stagger-in">
+          <article class="bento-card spotlight-card">
+            <div class="bento-top">
+              <span class="bento-tag">Design Engineering</span>
+              <span class="status-badge">Interactive</span>
+            </div>
+            <h3>Multi-View Personal Portfolio</h3>
+            <p>
+              Crafted with an editorial glassmorphic aesthetic, adaptive Dark/Light themes, cursor-reactive spotlights, and seamless client-side page transitions without heavy frameworks.
+            </p>
+            <div class="pill-row">
+              <span class="soft-pill">Editorial UI</span>
+              <span class="soft-pill">CSS Grid &amp; Variables</span>
+              <span class="soft-pill">Page Transitions</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card">
+            <div class="bento-top">
+              <span class="bento-tag">In Exploration</span>
+              <span class="status-badge">2025 – 2027</span>
+            </div>
+            <h3>Interactive Web &amp; Data Apps</h3>
+            <p>
+              Continuously building new frontend interfaces and database-driven mini-applications throughout my BCA coursework, pairing JavaScript interactivity with MySQL and MongoDB.
+            </p>
+            <div class="pill-row">
+              <span class="soft-pill">JavaScript</span>
+              <span class="soft-pill">MySQL</span>
+              <span class="soft-pill">Git &amp; GitHub</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="page-pager stagger-in">
+          <button class="pager-btn" type="button" data-nav-target="about">← Back to About</button>
+          <button class="pager-btn pager-next" type="button" data-nav-target="expertise">Next: Expertise →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: EXPERTISE ==================== -->
+    <section class="page-view" id="page-expertise" data-page="expertise" hidden aria-labelledby="expertise-heading">
+      <div class="container">
+        <div class="page-intro stagger-in">
+          <span class="section-label">Capabilities &amp; Craft</span>
+          <h1 class="page-title" id="expertise-heading">
+            A balanced blend of <span class="serif-accent">design</span> and structured logic.
+          </h1>
+          <p class="page-subtitle">
+            Explore the web technologies, programming foundations, and database tools I build with.
+          </p>
+        </div>
+
+        <div class="filter-pills stagger-in" role="tablist" aria-label="Filter expertise">
+          <button class="filter-pill active" type="button" data-filter="all" aria-selected="true">Everything</button>
+          <button class="filter-pill" type="button" data-filter="web" aria-selected="false">Web &amp; UI</button>
+          <button class="filter-pill" type="button" data-filter="programming" aria-selected="false">Programming</button>
+          <button class="filter-pill" type="button" data-filter="data" aria-selected="false">Databases &amp; Tools</button>
+        </div>
+
+        <div class="expertise-grid stagger-in" id="skills-grid">
+          <article class="bento-card skill-tile spotlight-card" data-category="web">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+            </div>
+            <span class="bento-tag">Web &amp; UI</span>
+            <h3>HTML5 &amp; Semantic Structure</h3>
+            <p>Clean, accessible document architecture that forms a reliable foundation for responsive interfaces.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="web">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <span class="bento-tag">Web &amp; UI</span>
+            <h3>CSS3 &amp; Responsive Design</h3>
+            <p>Modern Grid and Flexbox layouts, fluid typography, smooth transitions, and polished visual hierarchy.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="programming">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <span class="bento-tag">Programming • Certified</span>
+            <h3>C Programming</h3>
+            <p>Strong command of structured logic, functions, arrays, and core algorithmic problem solving.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="programming">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+            </div>
+            <span class="bento-tag">Programming • Certified</span>
+            <h3>Java</h3>
+            <p>Object-oriented programming principles, modular class design, and clean application structure.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="programming">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span class="bento-tag">Programming</span>
+            <h3>VB.NET</h3>
+            <p>Event-driven desktop interfaces, form workflows, and structured application development.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="data">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <span class="bento-tag">Databases • Certified</span>
+            <h3>MongoDB</h3>
+            <p>Document-oriented NoSQL data modeling, queries, and full-stack application persistence.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="data">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="10" x2="9" y2="19"/></svg>
+            </div>
+            <span class="bento-tag">Databases</span>
+            <h3>MySQL</h3>
+            <p>Relational database design, structured SQL queries, joins, and clean schema organization.</p>
+          </article>
+
+          <article class="bento-card skill-tile spotlight-card" data-category="data">
+            <div class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+            </div>
+            <span class="bento-tag">Workflow • Certified</span>
+            <h3>Git, GitHub &amp; VS Code</h3>
+            <p>Clean version control habits, repository management, and efficient development tooling.</p>
+          </article>
+        </div>
+
+        <div class="page-pager stagger-in">
+          <button class="pager-btn" type="button" data-nav-target="work">← Back to Work</button>
+          <button class="pager-btn pager-next" type="button" data-nav-target="journey">Next: Journey →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: JOURNEY ==================== -->
+    <section class="page-view" id="page-journey" data-page="journey" hidden aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="page-intro stagger-in">
+          <span class="section-label">Story &amp; Credentials</span>
+          <h1 class="page-title" id="journey-heading">
+            Curiosity, <span class="serif-accent">creativity</span>, and continuous growth.
+          </h1>
+          <p class="page-subtitle">
+            Academic foundations in Bangalore paired with verified certifications and creative pursuits outside the screen.
+          </p>
+        </div>
+
+        <!-- Personal Identity Bento -->
+        <div class="journey-bento stagger-in">
+          <article class="bento-card spotlight-card story-card">
+            <span class="bento-tag">Perspective</span>
+            <h2>Driven by curiosity &amp; creative expression</h2>
+            <p>
+              I aim to grow in collaborative spaces where creativity, curiosity, and technology meet. Beyond Computer Applications, <strong>drawing</strong> trains my eye for composition and color, <strong>dancing</strong> builds rhythm and flow, and <strong>reading</strong> keeps me curious about new ideas.
+            </p>
+            <div class="pill-row">
+              <span class="soft-pill">Drawing</span>
+              <span class="soft-pill">Dancing</span>
+              <span class="soft-pill">Reading</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card">
+            <span class="bento-tag">Languages</span>
+            <h3>Multilingual Communicator</h3>
+            <div class="lang-list">
+              <div class="lang-row">
+                <span>English</span>
+                <span class="lang-level">Fluent</span>
+              </div>
+              <div class="lang-row">
+                <span>Hindi</span>
+                <span class="lang-level">Proficient</span>
+              </div>
+              <div class="lang-row">
+                <span>Kannada</span>
+                <span class="lang-level">Basic</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Education Cards -->
+        <div class="section-block stagger-in">
+          <h2 class="block-heading">Academic Foundation</h2>
+          <div class="two-col-grid">
+            <article class="bento-card spotlight-card">
+              <div class="bento-top">
+                <span class="bento-tag">2024 – 2027</span>
+                <span class="status-badge">CGPA 7.79 / 10</span>
+              </div>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="edu-place">Kristu Jayanti University, Bangalore</p>
+              <p>
+                Building deep foundations in software engineering, web technologies, databases, and full-stack project development.
+              </p>
+            </article>
+
+            <article class="bento-card spotlight-card">
+              <div class="bento-top">
+                <span class="bento-tag">Pre-University</span>
+                <span class="status-badge">Completed</span>
+              </div>
+              <h3>Pre-University Course (PUC)</h3>
+              <p class="edu-place">Narayana PU College, Bangalore</p>
+              <p>
+                Strengthened analytical problem-solving and study discipline ahead of pursuing Computer Applications.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="section-block stagger-in">
+          <h2 class="block-heading">Verified Certifications</h2>
+          <div class="certs-showcase">
+            <article class="bento-card cert-tile spotlight-card">
+              <span class="cert-num">01</span>
+              <h3>MongoDB (Developer Path)</h3>
+              <p>NoSQL data modeling, document queries, and application persistence.</p>
+            </article>
+            <article class="bento-card cert-tile spotlight-card">
+              <span class="cert-num">02</span>
+              <h3>Git &amp; GitHub Fundamentals</h3>
+              <p>Version control workflows, branching, and collaborative repositories.</p>
+            </article>
+            <article class="bento-card cert-tile spotlight-card">
+              <span class="cert-num">03</span>
+              <h3>Digital Engineering – NASSCOM</h3>
+              <p>Industry-aligned digital engineering concepts and software readiness.</p>
+            </article>
+            <article class="bento-card cert-tile spotlight-card">
+              <span class="cert-num">04</span>
+              <h3>Programming in Java</h3>
+              <p>Object-oriented design patterns and structured Java development.</p>
+            </article>
+            <article class="bento-card cert-tile spotlight-card">
+              <span class="cert-num">05</span>
+              <h3>Programming in C</h3>
+              <p>Core procedural logic, memory concepts, and algorithmic thinking.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="page-pager stagger-in">
+          <button class="pager-btn" type="button" data-nav-target="expertise">← Back to Expertise</button>
+          <button class="pager-btn pager-next" type="button" data-nav-target="about">Back to About Me →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <p>Savithri Kumari Khadka • Bangalore, India</p>
+      <div class="footer-nav">
+        <button type="button" data-nav-target="about">About Me</button>
+        <button type="button" data-nav-target="work">Work</button>
+        <button type="button" data-nav-target="expertise">Expertise</button>
+        <button type="button" data-nav-target="journey">Journey</button>
+        <button type="button" data-open-resume>Resume</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Resume Modal -->
+  <div class="modal-backdrop" id="resume-modal" hidden role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="bento-tag">Curriculum Vitae</span>
+          <h3 id="resume-modal-title">Savithri Kumari Khadka</h3>
+        </div>
+        <div class="modal-actions">
+          <a href="resume.jpeg" download="Savithri_Kumari_Khadka_Resume.jpeg" class="btn btn-primary modal-download-btn">
+            <span>Download</span>
+          </a>
+          <button class="theme-btn modal-close-btn" type="button" data-close-modal="resume-modal" aria-label="Close resume modal">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <img src="resume.jpeg" alt="Resume of Savithri Kumari Khadka" class="resume-preview-img" />
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
